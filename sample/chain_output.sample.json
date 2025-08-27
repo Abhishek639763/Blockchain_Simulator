@@ -1,0 +1,23 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": 1700000000000,
+      "transactions": [
+        {
+          "fromAddress": "SYSTEM",
+          "toAddress": "first",
+          "amount": 0.0,
+          "timestamp": 1700000000000,
+          "txId": "..."
+        }
+      ],
+      "previousHash": "0",
+      "nonce": 12345,
+      "hash": "0000e3b2..."
+    }
+  ],
+  "pendingTransactions": [],
+  "difficulty": 4,
+  "miningReward": 25.0
+}

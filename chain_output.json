@@ -1,0 +1,67 @@
+{
+  "chain": [
+    {
+      "hash": "0000439135b4d0c865b8da71b52d5106c0bea72e1e0ba0e9452253541dbd8dea",
+      "previousHash": "0",
+      "transactions": [
+        {
+          "from": "SYSTEM",
+          "to": "alice",
+          "amount": 50.0
+        }
+      ],
+      "timeStamp": 1756275027075,
+      "nonce": 54205
+    },
+    {
+      "hash": "0000eccd899de7aecdfcfd8c24e48e15babb9257e46a3c05c30f25d3300cbdbb",
+      "previousHash": "0000439135b4d0c865b8da71b52d5106c0bea72e1e0ba0e9452253541dbd8dea",
+      "transactions": [
+        {
+          "from": "alice",
+          "to": "bob",
+          "amount": 5.0
+        },
+        {
+          "from": "bob",
+          "to": "carol",
+          "amount": 2.5
+        }
+      ],
+      "timeStamp": 1756275027325,
+      "nonce": 131745
+    },
+    {
+      "hash": "000060cccf171b1a636c6d284272036bc6b18ec198d4039aedaf60047938d4c7",
+      "previousHash": "0000eccd899de7aecdfcfd8c24e48e15babb9257e46a3c05c30f25d3300cbdbb",
+      "transactions": [
+        {
+          "from": "SYSTEM",
+          "to": "miner-addr-1",
+          "amount": 25.0
+        },
+        {
+          "from": "carol",
+          "to": "dave",
+          "amount": 1.0
+        },
+        {
+          "from": "alice",
+          "to": "dave",
+          "amount": 3.0
+        }
+      ],
+      "timeStamp": 1756275027570,
+      "nonce": 26380
+    }
+  ],
+  "pendingTransactions": [
+    {
+      "from": "SYSTEM",
+      "to": "miner-addr-1",
+      "amount": 25.0
+    }
+  ],
+  "difficulty": 4,
+  "miningReward": 25.0
+}
